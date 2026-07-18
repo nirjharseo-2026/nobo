@@ -1,0 +1,6 @@
+{
+  "name": "Nobodigonto AI Agency",
+  "description": "Premium, responsive AI-powered web engineering, digital marketing, and business automation platform for small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
